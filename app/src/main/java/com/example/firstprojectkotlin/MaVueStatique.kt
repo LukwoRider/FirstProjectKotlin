@@ -31,13 +31,19 @@ fun MaVueStatique() {
             modifier = Modifier.fillMaxWidth(),
             shape = RoundedCornerShape(12.dp),
             colors = androidx.compose.material3.CardDefaults.cardColors(
-                containerColor = Color(0xFFDACB41) // couleur de fond de la carte
+                containerColor = Color(0xFFD6E805)
             )
         ) {
-            Text(
-                text = "Ceci est une carte avec du texte",
-                modifier = Modifier.padding(16.dp)
-            )
+            Column (
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(16.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.Center
+            ) {
+                Text("Matic")
+                Text("Lyam")
+            }
         }
 
         Image(
